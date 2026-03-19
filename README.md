@@ -1,6 +1,6 @@
 <div align="center">
     <p>
-        <img align="center" alt="count" src="https://count.getloli.com/@Lucas Gray?name=Lucas+Gray&theme=random&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&num=99">
+        <img align="center" alt="count" src="https://count.getloli.com/@Lucas Gray?name=Lucas+Gray&theme=random&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto">
     </p>
 </div>
 
