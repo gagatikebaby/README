@@ -4,4 +4,4 @@
     </p>
 </div>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=11F798&width=435&lines=Good+Good+Study+%2C+Day+Day+Up)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=11F798&width=435&lines=Hello%2C+I'm+Lucas+Gray)](https://git.io/typing-svg)
